@@ -57,7 +57,14 @@ const adventVideos = [
   { day: 13, type: "video", title: "wunderschönen Tag der Republik Malta!", videoId: "8gYDjWUefI4", message: "Muss man nicht viel mehr dazu sagen. Aber kennst du auch das andere Malta?" },
   { day: 14, type: "video", title: "history time", videoId: "hpcZmuz2LGY", message: "Heute im Jahr 1911 erreichte Roald Amundsen als erster den geographischen Südpol." },
   { day: 15, type: "video", title: "Türchen 15", videoId: "", message: "" },
-  { day: 16, type: "video", title: "Türchen 16", videoId: "", message: "" },
+  {
+    day: 16,
+    type: "link",
+    title: "drinking age",
+    buttonText: "auf zum Spaß!",
+    url: "https://pudding.cool/2021/03/wine-model/",
+    message: "Wieviel Glühwein hattest du schon in diesen Jahr?"
+  },
   { day: 17, type: "video", title: "ready for takeoff", videoId: "SCQhIWsQJsI", message: "Heute feiern wir das jubiläum des ersten fluges der brüder wright im Jahr 1903. So viele Flugzeug-spezifische Jubiläen, was mach ich nur damit?" },
   { day: 18, type: "video", title: "Türchen 18", videoId: "", message: "" },
   { day: 19, type: "video", title: "urlaubsreif", videoId: "0fWFYp0wB6w", message: "Als Optimierungsenthusiast stellt man sich natürlich die Frage, gibt es ein mathematisch perfektes Urlaubsziel?" },
