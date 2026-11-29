@@ -46,10 +46,10 @@ const adventVideos = [
    {
     day: 9,
     type: "link",
-    title: "(ugly christmas) sweater weather",
-    buttonText: "Langsam kann man de.",
-    url: "https://example.com",
-    message: "Ich habe etwas für dich."
+    title: "fun with words",
+    buttonText: "entdecke den Spaß!",
+    url: "https://books.google.com/ngrams/graph?content=Ian%2C+Johanna&year_start=1800&year_end=2022&corpus=en&smoothing=3",
+    message: "Falls du dich schon immer gefragt hast, wie of ein gewisses Wort in Google Books vorkommt. Ich hab das Gefühl mein Peak war wohl in den 20ern.."
   },
   { day: 10, type: "video", title: "strike", videoId: "", message: "wie man so schön sagt wenn man beim bowling alle 10 trifft. Wenn das nicht nach einem Video über Bowlingkugeln schreit weiß ich auch nicht." },
   { day: 11, type: "video", title: "einen wunderschönen Tag des Berges", videoId: "", message: "Nepal steht schon länger auf meiner Liste, und ebenso das angrenzende Bhutan - das Land mit dem Bruttonationalglück. Und einem wirklich wirklich spannenden Flughafen." },
