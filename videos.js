@@ -42,7 +42,7 @@ const adventVideos = [
   },
   { day: 6, type: "video", title: "conspiracy time", videoId: "d0Fbcc8uWEc", message: "Der heilige Nikolaus von Myra lebte bis 286 - also vor 1740 Jahren. Aber waren es wirklich so viele? Zeit für eine meiner liebsten Verschwörungstheorien." },
   { day: 7, type: "video", title: "whiskey tango foxtrott", videoId: "", message: "Heute im Jahr 1944 würde die ICAO gegründet. Juhu das schreit nach einem Video über Flugzeuge!" },
-  { day: 8, type: "video", title: "chatty oder chat?", videoId: "", message: "Heute vor 11 Jahren wurde Open AI gegründet. Jetzt hatte zu diesem Anlass die Wahl zwischen einem weirden AI Video zum Techno-Remix von Jingle-Bells oder Statistik Content zu LLMs." },
+  { day: 8, type: "video", title: "chatty oder chat?", videoId: "aircAruvnKk&list=PLZHQObOWTQDNU6R1_67000Dx_ZCJB-3pi&index=1", message: "Heute vor 11 Jahren wurde Open AI gegründet. Jetzt hatte zu diesem Anlass die Wahl zwischen einem weirden AI Video zum Techno-Remix von Jingle-Bells oder Statistik Content zu LLMs. Ich hab mich natürlich für die Fun-Variante entschieden." },
    {
     day: 9,
     type: "link",
@@ -62,7 +62,7 @@ const adventVideos = [
   { day: 18, type: "video", title: "Türchen 18", videoId: "", message: "" },
   { day: 19, type: "video", title: "urlaubsreif", videoId: "0fWFYp0wB6w", message: "Als Optimierungsenthusiast stellt man sich natürlich die Frage, gibt es ein mathematisch perfektes Urlaubsziel?" },
   { day: 20, type: "video", title: "Türchen 20", videoId: "", message: "" },
-  { day: 21, type: "video", title: "wohin die Zeit verfliegt..", videoId: "", message: "" },
+  { day: 21, type: "video", title: "wohin die Zeit verfliegt..", videoId: "CwZW0CO7F-g", message: "" },
   { day: 22, type: "video", title: "Türchen 22", videoId: "", message: "" },
   { day: 23, type: "video", title: "ready?", videoId: "", message: "Man munkelt es gibt Menschen die sich nicht Monate im vorhinein Gedanken über Geschenke machen. Glücklicherweise haben sich die Menschen bei amazon sehr sehr viele Gedanken gemacht. Ich wollte übrigens schon immer mal nach Alaska." },
   { day: 24, type: "video", title: "Wunder des Lebens, oder so", videoId: "", message: "Wenn eine Geburt einen jahrtausende andauernden Kult auslöst, dann fragt man sich selbstverständlich, ob dieser Kult Wunder denn genau definiert hat und was genau der Prozess hinter der Klassifizierung eines solchen ist." }
