@@ -64,6 +64,6 @@ const adventVideos = [
   { day: 20, type: "video", title: "Türchen 20", videoId: "", message: "" },
   { day: 21, type: "video", title: "wohin die Zeit verfliegt..", videoId: "CwZW0CO7F-g", message: "Die längste Nacht und der kürzeste Tag. Von jetzt an gehts bergauf :) Falls dich die düstere Stimmung über die Fragen des Lebens, wie 'was ist eigentlich Zeit', grübeln hat lassen - zumindest due Frage 'Wie wird sie gemssen' ist ein spannendes rabbithole.." },
   { day: 22, type: "video", title: "Türchen 22", videoId: "", message: "" },
-  { day: 23, type: "video", title: "ready?", videoId: "https://www.youtube.com/watch?v=y3qfeoqErtY", message: "Man munkelt es gibt Menschen die sich nicht Monate im vorhinein Gedanken über Geschenke machen. Glücklicherweise haben sich die Menschen bei amazon sehr sehr viele Gedanken gemacht. Ich wollte übrigens schon immer mal nach Alaska (dort gibt es auch Orcas)." },
+  { day: 23, type: "video", title: "ready?", videoId: "y3qfeoqErtY", message: "Man munkelt es gibt Menschen die sich nicht Monate im vorhinein Gedanken über Geschenke machen. Glücklicherweise haben sich die Menschen bei amazon sehr sehr viele Gedanken gemacht. Ich wollte übrigens schon immer mal nach Alaska (dort gibt es auch Orcas)." },
   { day: 24, type: "video", title: "Wunder des Lebens, oder so", videoId: "", message: "Wenn eine Geburt einen jahrtausende andauernden Kult auslöst, dann fragt man sich selbstverständlich, ob dieser Kult Wunder denn genau definiert hat und was genau der Prozess hinter der Klassifizierung eines solchen ist." }
 ];
