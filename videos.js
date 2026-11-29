@@ -41,7 +41,7 @@ const adventVideos = [
     fact: "Löse mit Bedacht: 230 - 220 * 0.5 = ? - Du wirst es nicht glauben, aber die Antwort ist 5!"
   },
   { day: 6, type: "video", title: "conspiracy time", videoId: "d0Fbcc8uWEc", message: "Der heilige Nikolaus von Myra lebte bis 286 - also vor 1740 Jahren. Aber waren es wirklich so viele? Zeit für eine meiner liebsten Verschwörungstheorien." },
-  { day: 7, type: "video", title: "whiskey tango foxtrott", videoId: "", message: "Heute im Jahr 1944 würde die ICAO gegründet. Juhu das schreit nach einem Video über Flugzeuge!" },
+  { day: 7, type: "video", title: "whiskey tango foxtrott", videoId: "thqbjA2DC-E", message: "Heute im Jahr 1944 würde die ICAO gegründet. Juhu das schreit nach einem Video über Flugzeuge!" },
   { day: 8, type: "video", title: "chatty oder chat?", videoId: "aircAruvnKk&list=PLZHQObOWTQDNU6R1_67000Dx_ZCJB-3pi&index=1", message: "Heute vor 11 Jahren wurde Open AI gegründet. Jetzt hatte zu diesem Anlass die Wahl zwischen einem weirden AI Video zum Techno-Remix von Jingle-Bells oder Statistik Content zu LLMs. Ich hab mich natürlich für die Fun-Variante entschieden." },
    {
     day: 9,
@@ -51,8 +51,8 @@ const adventVideos = [
     url: "https://books.google.com/ngrams/graph?content=Ian%2C+Johanna&year_start=1800&year_end=2022&corpus=en&smoothing=3",
     message: "Falls du dich schon immer gefragt hast, wie of ein gewisses Wort in Google Books vorkommt. Ich hab das Gefühl mein Peak war wohl in den 20ern.."
   },
-  { day: 10, type: "video", title: "strike", videoId: "", message: "wie man so schön sagt wenn man beim bowling alle 10 trifft. Wenn das nicht nach einem Video über Bowlingkugeln schreit weiß ich auch nicht." },
-  { day: 11, type: "video", title: "einen wunderschönen Tag des Berges", videoId: "", message: "Nepal steht schon länger auf meiner Liste, und ebenso das angrenzende Bhutan - das Land mit dem Bruttonationalglück. Und einem wirklich wirklich spannenden Flughafen." },
+  { day: 10, type: "video", title: "strike", videoId: "t-plm-h03fY", message: "wie man so schön sagt wenn man beim bowling alle 10 trifft. Wenn das nicht nach einem Video über Bowlingkugeln schreit weiß ich auch nicht." },
+  { day: 11, type: "video", title: "einen wunderschönen Tag des Berges", videoId: "Ip3PfV1GF4U", message: "Nepal steht schon länger auf meiner Liste, und ebenso das angrenzende Bhutan - das Land mit dem Bruttonationalglück. Und einem wirklich wirklich spannenden Flughafen." },
   { day: 12, type: "video", title: "Willkommen im Club, alter Mann", videoId: "KtT_cgMzHx8", message: "Jetzt hast du sie gekackt, die magische Zahl und bist offiziell alt. Siebträger und Airfryer sind schon im Gepäck - kommt nun der Sauerteig-Staerter, der Hyrox oder doch das Rennrad - choose wisely würde ich sagen. Was auf keinen Fall fehlen darf, ist ein wenig Geburtstagsmathe :)" },
   { day: 13, type: "video", title: "wunderschönen Tag der Republik Malta!", videoId: "8gYDjWUefI4", message: "Muss man nicht viel mehr dazu sagen. Aber kennst du auch das andere Malta?" },
   { day: 14, type: "video", title: "history time", videoId: "hpcZmuz2LGY", message: "Heute im Jahr 1911 erreichte Roald Amundsen als erster den geographischen Südpol." },
