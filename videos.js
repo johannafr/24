@@ -68,7 +68,7 @@ const adventVideos = [
     day: 16,
     type: "link",
     title: "drinking age",
-    buttonText: "auf zum Spaß!",
+    buttonText: "Spaßiges mit Wein",
     url: "https://pudding.cool/2021/03/wine-model/",
     message: "Wieviel Glühwein hattest du schon in diesen Jahr?"
   },
